@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+  <title id="title">Eng AZAM — Software Engineer</title>
+  <desc id="desc">A dark, modern technology-inspired banner with geometric lines and a blue-to-violet gradient.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="55%" stop-color="#101b35"/>
+      <stop offset="100%" stop-color="#211343"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="52%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    <pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse">
+      <path d="M38 0H0V38" fill="none" stroke="#b8c7ff" stroke-opacity=".055" stroke-width="1"/>
+    </pattern>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="10" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="340" rx="28" fill="url(#bg)"/>
+  <rect width="1200" height="340" rx="28" fill="url(#grid)"/>
+  <circle cx="1010" cy="55" r="165" fill="#6366f1" opacity=".12"/>
+  <circle cx="1080" cy="280" r="180" fill="#06b6d4" opacity=".08"/>
+  <path d="M0 268H300l42-42h122m-70 74h104l52-52h88M792 0v60l-40 40h-74m522 92h-105l-35 35v113" fill="none" stroke="url(#accent)" stroke-opacity=".38" stroke-width="2"/>
+  <g fill="#7dd3fc" opacity=".78">
+    <circle cx="300" cy="268" r="4"/><circle cx="464" cy="226" r="4"/><circle cx="648" cy="248" r="4"/><circle cx="752" cy="100" r="4"/><circle cx="1099" cy="192" r="4"/>
+  </g>
+  <g transform="translate(82 82)">
+    <path d="M0 22 72 0l72 22v104l-72 34L0 126z" fill="#111d36" stroke="url(#accent)" stroke-width="3"/>
+    <path d="m34 48 20-10v63l-20-10m49-43 20-10v63l-20-10" fill="none" stroke="url(#accent)" stroke-linecap="round" stroke-linejoin="round" stroke-width="8" filter="url(#glow)"/>
+  </g>
+  <text x="275" y="151" fill="#f8fafc" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="64" font-weight="750" letter-spacing="1">Eng AZAM</text>
+  <rect x="279" y="176" width="420" height="4" rx="2" fill="url(#accent)"/>
+  <text x="279" y="222" fill="#cbd5e1" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="24" font-weight="500">SOFTWARE ENGINEER  ·  LIFELONG LEARNER</text>
+  <text x="279" y="264" fill="#94a3b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="20">Building thoughtfully. Learning continuously.</text>
+  <g transform="translate(945 240)" opacity=".65" fill="none" stroke="url(#accent)" stroke-width="2">
+    <path d="M0 0h30l14 14v30H14L0 30z"/><path d="M19 12v18m-8-9h16"/>
+    <circle cx="92" cy="20" r="22"/><path d="m82 20 7 7 14-16"/>
+  </g>
+</svg>
